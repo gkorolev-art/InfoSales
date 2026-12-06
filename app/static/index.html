@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#16284a">
+  <title>InfoSales — справка о бренде</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="wordmark" href="/" aria-label="InfoSales, главная">
+      <span class="brand-symbol" aria-hidden="true">i</span>
+      <span>InfoSales</span>
+    </a>
+    <nav aria-label="Основная навигация">
+      <button class="nav-item active" data-action="home" aria-label="Поиск бренда" aria-current="page"><span class="nav-icon" data-icon="search"></span><span>Поиск бренда</span></button>
+      <button class="nav-item" data-action="recent" aria-label="Недавние карточки"><span class="nav-icon" data-icon="clock"></span><span>Недавние карточки</span></button>
+      <button class="nav-item" data-action="sources" aria-label="Источники данных"><span class="nav-icon" data-icon="database"></span><span>Источники данных</span></button>
+    </nav>
+  </aside>
+  <div class="app-shell">
+    <main id="main" tabindex="-1"><div class="page-loading">Загружаем рабочее пространство…</div></main>
+  </div>
+  <div id="research-indicator" role="status" aria-label="Обработка запроса" hidden>
+    <span class="research-spinner" aria-hidden="true"></span>
+  </div>
+  <dialog id="modal"><div class="modal-head"><h2 id="modal-title"></h2><button class="icon-button" data-action="close-modal" aria-label="Закрыть">✕</button></div><div id="modal-body"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
